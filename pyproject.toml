@@ -1,0 +1,12 @@
+[project]
+name = "labelaudit"
+version = "0.1.0"
+description = "Audit classification labels in JSONL exports"
+authors = [{ name = "Hannah Walker" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+labelaudit = "labelaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
